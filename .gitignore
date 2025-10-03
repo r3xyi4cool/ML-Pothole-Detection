@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+build/
+dist/
+*.spec
+
+*.jpg
+*.png
+*.txt
+
+runs/best_weights/
+runs/compare/
+temp_results_v8/
+temp_results_v11/
+
+*.pt
